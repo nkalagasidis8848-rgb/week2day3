@@ -1,0 +1,264 @@
+/* ===== header / nav ===== */
+header {
+  width: 100%;
+  min-height: 400px;
+  padding-top: 3em;
+}
+#home header {
+  background: no-repeat lightgrey url("cliff_ocean.jpg");
+  background-size: 100%;
+}
+.main-header {
+  background-color: rgba(255, 255, 255, 0.8);
+  width: 710px;
+  margin: 2em auto;
+  min-height: 100px;
+  height: 100px;
+}
+
+/* ===== header backgrounds per page ===== */
+
+/* Home page */
+#home header {
+  background: no-repeat lightgrey url("cliff_ocean.jpg");
+  background-size: 100%;
+}
+#cliffs header {
+  background: no-repeat lightgrey url("forest_cliff.jpg");
+  background-size: 100%;
+}
+/* Activity page */
+#activity header {
+  background: no-repeat lightgrey url("runfly.jpg");
+  background-size: 100%;
+}
+
+/* Contact page */
+#contact header {
+  background: no-repeat lightgrey url("cliff_rock.jpg");
+  background-size: 100%;
+}
+
+.main-header .logo img {
+  width: 100px;
+  height: 100px;
+  margin: 0 2em 0 0;
+  float: left;
+}
+.mainmenu {
+  margin-left: 227px;
+  font-weight: 400;
+}
+.mainmenu ul li {
+  list-style-type: none;
+  display: inline-block;
+  padding-left: 25px;
+  padding-right: 25px;
+  border-left: 1px solid rgba(202, 204, 202, 0.6);
+  line-height: 100px;
+  text-transform: uppercase;
+  font-size: 14px;
+}
+.mainmenu ul li a {
+  text-decoration: none;
+  color: #888;
+}
+.mainmenu ul li a:hover {
+  color: #9ed034;
+}
+.mainmenu ul li.active {
+  background: #9ed034;
+  border: none;
+}
+.mainmenu ul li.active a {
+  color: #fff;
+}
+
+/* ===== main ===== */
+main {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #333;
+  max-width: 900px;
+  margin: 2.5rem auto;
+  padding: 0 1rem;
+}
+main h1, main h2 { color: #9ed034; }
+main h1 { font-size: 2rem; }
+main h2 { font-size: 1.25rem; margin-top: 1.25rem; }
+main p { line-height: 1.6; margin: 0.25rem 0 0.5rem; }
+
+/* Activities */
+table {
+  width: 1000px;
+  margin: 4em auto 0 auto;
+}
+caption {
+  background: #852B1B;
+  height: 40px;
+  color: #fff;
+  font-size: 1.3em;
+  font-weight: bold;
+  padding-top: 1em;
+}
+
+thead {
+  background: #BDE1FF;
+}
+
+tbody {
+  background: #EEFFE6;
+  text-align: center;
+}
+th, td {
+  width: 225px;
+  height: 75px;
+  vertical-align: middle;
+  border: solid 1px #852B1B;
+}
+
+th:first-child {
+  width: 125px;
+  height: 50px;
+  background: #4977D1;
+  color: #fff;
+}
+
+td:first-child {
+  font-weight: bold;
+  background: #BDE1FF;
+}
+/* ===== Contact form ===== */
+form {
+  max-width: 700px;
+  margin: 1.5rem 0 3rem;
+}
+
+fieldset {
+  border: 1px solid #E1E8B1;   /* light yellow-green frame */
+  padding: 1rem 1rem 1.25rem;
+}
+
+legend {
+  color: #4977D1;               /* blue label */
+  font-weight: 700;
+  letter-spacing: .03em;
+  padding: 0 .4rem;
+  text-transform: uppercase;
+}
+
+label {
+  display: block;
+  margin: .75rem 0 .25rem;
+  font-size: .95rem;
+  color: #555;
+}
+
+input[type="text"],
+input[type="email"],
+select,
+textarea {
+  width: 100%;
+  padding: .55rem .75rem;
+  border: 1px solid #cfcfcf;
+  border-radius: 2px;
+  font: inherit;
+  box-sizing: border-box;
+}
+
+textarea { min-height: 160px; }
+
+.radio-group { margin: .25rem 0 .5rem; }
+.radio-group input { margin-right: .35rem; }
+.radio-group label {
+  display: inline;
+  margin: 0 1rem 0 0;
+  font-weight: 600;
+}
+
+input[type="submit"] {
+  background: #4977D1;
+  color: #fff;
+  border: 0;
+  padding: .6rem 1.5rem;
+  border-radius: 4px;
+  margin-top: .75rem;
+  cursor: pointer;
+}
+input[type="submit"]:hover { filter: brightness(0.95); }
+
+
+/* ===== partners ===== */
+section { width: 100%; background-color: #A2B8C3; }
+section .partners {
+  width: 1200px;
+  padding: 2em 0 2em 0;
+  margin: 0 auto;
+  text-align: center;
+}
+section .partners .partner {
+  display: inline-block;
+  margin: 1.0em;
+  padding: 0.1em 1.5em;
+  background-color: #fff;
+  border-radius: 50%;
+}
+section .partners .partner img {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+}
+
+/* ===== footer & social ===== */
+footer {
+  width: 100%;
+  height: 155px;
+  padding-bottom: 1em;
+  background-color: #ecfab8;
+}
+footer #mainDisclaimer .copy {
+  padding: 3.5em 3.5em 3.5em 3.5em;
+  float: left;
+  font-size: 0.9em;
+}
+footer #mainDisclaimer .social {
+  padding: 2.5em;
+  margin-right: 9.25em;
+  float: right;
+}
+footer #disclaimer { clear: both; }
+footer #disclaimer p { font-size: 0.85em; text-align: center; }
+
+section .social .fa {
+  padding: 15px;
+  font-size: 24px;
+  width: 24px;
+  text-align: center;
+  text-decoration: none;
+  margin: 0 8px;
+  border-radius: 50%;
+  background: #fff;
+  color: #333;
+  transition: background 0.2s, color 0.2s;
+}
+section .social .fa:hover {
+  opacity: 0.7;
+  background: #9ed034;
+  color: #fff;
+}
+/* Cliffs grid/cards */
+.cliffs-grid {
+  max-width: 900px;
+  margin: 1.5rem auto 2.5rem;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 2rem;
+}
+.cliff h3 {
+  margin: 0 0 .5rem 0;
+  padding: .6rem 1rem;
+  background: #7d2f27; /* maroon bar like the screenshot */
+  color: #fff;
+  text-align: center;
+  font-weight: 700;
+}
+.cliff img { width: 100%; height: auto; display: block; }
